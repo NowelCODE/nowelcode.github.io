@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ribbit: privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p class="back"><a href="index.html">Ribbit</a></p>
+  <h1>Privacy policy</h1>
+  <p class="lede">Effective December 11, 2026</p>
+
+  <p>Ribbit is a personal set of OBS stream overlays. It runs only on its developer's own computer, and only its developer signs in to it. This policy explains what it reads, what it keeps and what it shares.</p>
+
+  <h2>What Ribbit reads from Google</h2>
+  <p>With the streamer's permission, Ribbit uses the YouTube Data API with read-only access (the <code>youtube.readonly</code> scope) to:</p>
+  <ul>
+    <li>find the streamer's own live broadcast while they are live, and</li>
+    <li>read that broadcast's live chat: each message's text, the sender's display name, and Super Chat, membership and message-removal events.</li>
+  </ul>
+  <p>Ribbit cannot post, edit or delete anything on YouTube.</p>
+
+  <h2>How it uses that data</h2>
+  <p>Chat messages are shown in the stream's chat column as they arrive, next to Twitch chat. Super Chats and new memberships appear as on-screen thank-you alerts and can count toward an on-screen goal. Messages that YouTube removes are removed from the overlay too.</p>
+
+  <h2>What it keeps</h2>
+  <ul>
+    <li><strong>Sign-in tokens</strong> are stored in files on the streamer's computer that only the streamer's user account can read.</li>
+    <li><strong>Chat messages</strong> are held in memory only: the newest few dozen, for a couple of minutes, so the overlay can redraw. They are never written to disk or logs.</li>
+    <li>A small count of how many YouTube API requests were made today, so Ribbit stays within YouTube's daily limit.</li>
+  </ul>
+
+  <h2>What it shares</h2>
+  <p>Nothing. Ribbit has no server, no analytics and no advertising. Data from Google goes only from Google to the streamer's computer. Chat shown on stream is the same public chat viewers already see on YouTube.</p>
+  <p>Ribbit's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Other services</h2>
+  <p>Ribbit also connects to Twitch and StreamElements with the streamer's own accounts, to show chat, alerts and tips. The same rules apply: tokens stay on the streamer's computer and nothing is shared.</p>
+
+  <h2>Removing access</h2>
+  <p>Access can be removed at any time from <a href="https://myaccount.google.com/permissions">your Google Account's third-party access page</a>. Signing out of Ribbit also deletes its stored YouTube token.</p>
+
+  <h2>This website</h2>
+  <p>This site is static pages hosted on GitHub Pages. It sets no cookies and runs no scripts. GitHub may keep standard server logs, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted here with a new effective date. Questions: <a href="https://github.com/NowelCODE">github.com/NowelCODE</a>.</p>
+</main>
+</body>
+</html>
